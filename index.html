@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>貊泽别凹小游戏了</title>
+    <style>
+        /* --- 颜色变量定义 (根据你的配色卡提取) --- */
+        :root {
+            --bg-color: #FBEAE7;       /* 极浅粉 - 主色底 */
+            --title-color: #2B5764;    /* 深青色 - 辅助色B深色 */
+            --card-bg: #FFFFFF;        /* 纯白 - 卡片背景，保持干净 */
+            --game-title: #A15145;     /* 深砖红 - 主色深色 */
+            --game-desc: #84959A;      /* 灰青色 - 辅助色B中间色 */
+            --hover-shadow: rgba(156, 183, 164, 0.4); /* 灰绿色阴影 - 互补色 */
+        }
+
+        /* 基础页面样式 */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: #333;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: var(--title-color);
+            margin-bottom: 40px;
+            font-size: 2.2rem;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.05); /* 轻微文字阴影增加质感 */
+        }
+        
+        /* 响应式网格布局 */
+        .game-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 30px;
+            max-width: 900px;
+            margin: 0 auto; 
+        }
+
+        /* 游戏卡片样式 */
+        .game-card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 15px;
+            text-align: center;
+            text-decoration: none; 
+            color: inherit;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+            transition: all 0.3s ease; /* 动画过渡更平滑 */
+            display: block;
+            border: 2px solid transparent;
+        }
+
+        /* 鼠标悬浮特效 */
+        .game-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 20px var(--hover-shadow);
+            border-color: #F7D8D3; /* 悬浮时边框变浅粉色 */
+        }
+
+        /* --- 核心：图标大小统一 --- */
+        .game-icon {
+            width: 100%;
+            aspect-ratio: 1 / 1;     /* 强制正方形比例 */
+            object-fit: cover;       /* 自动裁剪填充，防止图片被拉伸或压扁 */
+            object-position: center; /* 裁剪时保留中心部分 */
+            border-radius: 12px;
+            margin-bottom: 12px;
+            background-color: #f8f9fa; /* 图片加载前的占位底色 */
+        }
+
+        .game-title {
+            font-size: 1.15rem;
+            margin: 8px 0 4px 0;
+            font-weight: bold;
+            color: var(--game-title);
+        }
+
+        .game-desc {
+            font-size: 0.85rem;
+            color: var(--game-desc);
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🦊 貊泽别凹小游戏了 🦊</h1>
+
+    <div class="game-grid">
+        
+        <a href="https://glittery-trifle-1042cf.netlify.app" target="_blank" class="game-card">
+            <img src="icon/JiaoXiao2048.png" alt="2048" class="game-icon">
+            <div class="game-title">2048</div>
+            <div class="game-desc">合成小猫糕</div>
+        </a>
+
+        <a href="https://jiaoxiaojump.netlify.app/" target="_blank" class="game-card">
+            <img src="icon/JiaoXiaoJump.png" alt="跳一跳" class="game-icon">
+            <div class="game-title">跳一跳</div>
+            <div class="game-desc">椒JUMP，霄JUMP</div>
+        </a>
+
+        <a href="https://heartfelt-narwhal-a3e4c8.netlify.app/" target="_blank" class="game-card">
+            <img src="icon/JiaoJiaoJiaoXiaoXiaoXiao.png" alt="叠叠乐" class="game-icon">
+            <div class="game-title">叠叠乐</div>
+            <div class="game-desc">要是现实中也能叠这么高就好了</div>
+        </a>
+
+        <a href="https://roaring-blancmange-3d665f.netlify.app/" target="_blank" class="game-card">
+            <img src="icon/BIGJiaoXiao.jpeg" alt="合成大西瓜" class="game-icon">
+            <div class="game-title">合成大椒霄</div>
+            <div class="game-desc">梦开始的地方</div>
+        </a>
+
+    </div>
+
+</body>
+</html>
